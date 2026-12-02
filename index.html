@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>My todo app</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="todo-card" aria-labelledby="page-title">
+      <header class="page-header">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="eyebrow">A little more focused</p>
+        <h1 id="page-title">My todo app</h1>
+        <p class="subtitle">Make room for what matters today.</p>
+      </header>
+
+      <form class="todo-form" id="todo-form">
+        <label class="visually-hidden" for="todo-input">New todo</label>
+        <input id="todo-input" name="todo" type="text" placeholder="What needs to get done?" autocomplete="off" maxlength="160" required>
+        <button class="add-button" type="submit"><span aria-hidden="true">+</span><span>Add todo</span></button>
+      </form>
+
+      <section class="list-section" aria-labelledby="list-heading">
+        <div class="list-heading-row">
+          <h2 id="list-heading">Your list</h2>
+          <span class="task-count" id="task-count" aria-live="polite">0 tasks</span>
+        </div>
+        <ul class="todo-list" id="todo-list" aria-label="Todo items"></ul>
+        <p class="empty-state" id="empty-state">Your list is clear. Add a todo to get started.</p>
+      </section>
+      <footer class="card-footer"><span class="footer-dot" aria-hidden="true"></span><span>One step at a time</span></footer>
+    </section>
+  </main>
+</body>
+</html>
